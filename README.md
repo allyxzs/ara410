@@ -1,9 +1,9 @@
 # ARA 410 · Acessa
 
-![Demonstração do ARA 410 Acessa: achados da página de exemplo aparecendo um a um ao lado dos pares de contraste WCAG](assets/demo.gif)
+![Demonstração do ARA 410 Acessa: placa de sinalização preta e amarela, achados da página de exemplo aparecendo um a um na Parada 1, ao lado dos pares de contraste WCAG na Parada 2](assets/demo.gif)
 
 <p align="center">
-  <img src="assets/logo.svg" alt="Logotipo do ARA 410: rampa amarela com piso podotátil levando a uma porta aberta" width="140">
+  <img src="assets/logo.svg" alt="Logotipo do ARA 410: placa de sinalização preta e amarela com pictograma de pessoa com bengala sobre piso podotátil e o número 410" width="140">
 </p>
 
 ## Todo mundo entra pela mesma porta
@@ -18,7 +18,7 @@ nativo).
 Faz parte da família **4xx**: ferramentas de desenvolvimento locais e
 privadas, uma especialidade por número.
 
-![Print da interface: painel de achados da Padaria Pão Dourado e tabela de pares de contraste sobre concreto com faixa podotátil amarela](assets/print.png)
+![Print da interface: placa mestra preta com pictograma amarelo, faixa podotátil de alerta, pista direcional guiando as placas Parada 1 (achados da Padaria Pão Dourado) e Parada 2 (pares de contraste), com travessia de pedestres na base](assets/print.png)
 
 ## O que ele examina
 
@@ -60,7 +60,7 @@ A página embutida é a da **Padaria Pão Dourado** (`exemplo/pagina.html` +
 - alvos declarados de **28px** (aviso) e **16px** (erro), contra o link
   conforme de **48px** de altura.
 
-![Gráfico de barras amarelas com pontos em relevo: achados do exemplo por regra, sobre fundo de concreto](assets/grafico.svg)
+![Placa de sinalização com gráfico de barras amarelas com pontos em relevo: achados do exemplo por regra, pista podotátil à esquerda e travessia de pedestres na base](assets/grafico.svg)
 
 ## Como rodar
 
@@ -90,11 +90,21 @@ bin/ara410 scan exemplo   # sai com código 1: a padaria tem violações
 ## Interface web
 
 `bin/ara410 serve` sobe em **127.0.0.1:4100** (só nesta máquina) uma
-página com tema de rampa e sinalização tátil — piso podotátil amarelo
-sobre concreto — que segue o que prega: `lang="pt-BR"`, link para pular
-ao conteúdo, rótulos em todos os campos, foco visível, alvos de 48px,
-`aria-live` nos resultados e contraste folgado. Nela dá para colar HTML
-e CSS, carregar o exemplo da padaria e usar a calculadora de contraste.
+página que é, ela mesma, **sinalização urbana**: placa mestra preta com
+pictograma amarelo de pessoa com bengala, faixa podotátil de alerta em
+relevo (pontos em CSS puro) e uma **pista podotátil direcional** amarela
+descendo a página e guiando a leitura até cada “parada” — placas brancas
+de borda preta grossa com pictogramas grandes desenhados à mão (documento
+com lupa, círculo meio preto/meio branco), placas direcionais “siga a
+faixa” e travessia de pedestres no rodapé. Contraste máximo
+(preto/amarelo/branco) e tipografia grande fazem parte do desenho — e ela
+segue o que prega: `lang="pt-BR"`, link para pular ao conteúdo, rótulos e
+dicas em todos os campos, foco bem visível, alvos de 56px, `aria-live`
+nos resultados, respeito a `prefers-reduced-motion` e `forced-colors`.
+Rodando o próprio analisador sobre a página servida: **0 erros, 0 avisos,
+28 pares de contraste avaliados e nenhum reprovado** (o menor é 8,93:1) —
+há um teste que garante isso. Nela dá para colar HTML e CSS, carregar o
+exemplo da padaria e usar a calculadora de contraste.
 
 ### API JSON
 
@@ -127,7 +137,8 @@ node --test tests/*.test.ts   # ou: make test
 **70 testes** com `node:test`, cobrindo a matemática WCAG conhecida
 (preto/branco = 21, `#767676` = 4,54, `#777777` = 4,48…), cada regra do
 analisador, o exemplo embutido (11 erros, 1 aviso, 7 pares), o scan de
-pasta e a API inteira (200/400/404/405) numa porta efêmera local.
+pasta, a API inteira (200/400/404/405) numa porta efêmera local e a
+autoauditoria da própria interface (0 erros, 0 avisos, 28 pares).
 
 ## Estrutura
 
