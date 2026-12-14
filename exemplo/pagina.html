@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Padaria Pão Dourado — encomendas</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <h1>Padaria Pão Dourado</h1>
+  <img src="fachada.jpg">
+  <p class="apagado">Aberto todos os dias, das 6h às 20h.</p>
+</header>
+<main>
+  <h3>Encomende seu bolo</h3>
+  <form>
+    <input id="nome" type="text" placeholder="Seu nome">
+    <input id="telefone" type="tel" placeholder="(11) 90000-0000">
+    <button class="botao-mini" tabindex="3">Enviar</button>
+    <button class="icone" aria-oculto="sim" aria-hidden="talvez">×</button>
+  </form>
+  <p style="color: #999999; background-color: #ffffff">
+    Promoção de terça: pão de queijo em dobro.
+  </p>
+
+  <!-- Trecho conforme: o analisador não deve apontar nada aqui. -->
+  <h2>Como chegar</h2>
+  <img src="mapa.png" alt="Mapa: a padaria fica na esquina da rua das Flores com a avenida Central">
+  <img src="divisor.png" alt="">
+  <form>
+    <label for="email">E-mail para avisos</label>
+    <input id="email" type="email">
+    <label>Quantidade <input id="qtd" type="number" min="1"></label>
+    <input id="busca" type="search" aria-label="Buscar no cardápio">
+    <a class="menu" href="#cardapio">Ver o cardápio</a>
+  </form>
+  <p style="color: #1a1a1a; background-color: #ffffff">
+    Rampa na entrada e cardápio em fonte ampliada, é só pedir.
+  </p>
+</main>
+</body>
+</html>

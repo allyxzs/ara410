@@ -1,0 +1,43 @@
+/* estilo.css — folha da Padaria Pão Dourado (exemplo do ARA 410) */
+
+body {
+  color: #222222;
+  background-color: #ffffff;
+}
+
+/* Cinza claro demais sobre branco: reprova no contraste. */
+.apagado {
+  color: #aaaaaa;
+  background-color: #ffffff;
+}
+
+/* Botão pequeno: 28px fica abaixo dos 44px recomendados. */
+button.botao-mini {
+  width: 28px;
+  height: 28px;
+  color: #ffffff;
+  background-color: #8a5a00;
+}
+
+/* Ícone de fechar minúsculo: 16px reprova até no mínimo de 24px. */
+button.icone {
+  width: 16px;
+  height: 16px;
+}
+
+/* Conforme: alvo generoso e contraste folgado. */
+a.menu {
+  display: inline-block;
+  width: 160px;
+  height: 48px;
+  color: #14213d;
+  background-color: #f7c948;
+}
+
+/* Texto grande tem mínimo menor (3:1) — e este passa. */
+.chamada {
+  font-size: 28px;
+  font-weight: bold;
+  color: #8a8a8a;
+  background-color: #ffffff;
+}
