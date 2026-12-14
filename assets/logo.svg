@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logotipo do ARA 410 Acessa: rampa amarela com piso podotátil">
+  <title>ARA 410 Acessa</title>
+  <rect width="240" height="240" rx="36" fill="#14213d"/>
+  <!-- Porta aberta -->
+  <path d="M70 178 V84 a50 50 0 0 1 100 0 V178" fill="none" stroke="#fffdf6" stroke-width="13"/>
+  <!-- Rampa -->
+  <path d="M34 196 L206 150 L206 196 Z" fill="#f7c948"/>
+  <!-- Pontos do piso podotátil sobre a rampa -->
+  <circle cx="74" cy="186" r="8" fill="#e0a800" stroke="#8a5a00" stroke-width="2"/>
+  <circle cx="116" cy="175" r="8" fill="#e0a800" stroke="#8a5a00" stroke-width="2"/>
+  <circle cx="158" cy="164" r="8" fill="#e0a800" stroke="#8a5a00" stroke-width="2"/>
+  <!-- Corrimão -->
+  <line x1="40" y1="168" x2="200" y2="124" stroke="#fffdf6" stroke-width="7" stroke-linecap="round"/>
+</svg>
